@@ -45,6 +45,7 @@ Controller → Service → Repository → Database
 ## Folder Structure
 ---------------------------------------------
 
+```
 com.knowledge.platform
 │
 ├── controller
@@ -55,6 +56,7 @@ com.knowledge.platform
 ├── security
 ├── exception
 └── config
+```
 
 ---------------------------------------------
 ## Key Design Decisions
